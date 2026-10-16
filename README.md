@@ -1,26 +1,31 @@
 # FRMCS-Security-for-HST
 
 Research into a security framework for High-Speed Train (HST) and High-Speed
-Unit (HSU) communications as railways transition from the Global System for
-Mobile Communications – Railway (GSM-R) to the Future Railway Mobile
-Communication System (FRMCS).
+UE (HSU)/High Speed Cell communications as railways transition from the Global 
+System for Mobile Communications – Railway (GSM-R) to the Future Railway Mobile
+Communication System (FRMCS). FRMCS uses 5G NR TDD (_DDDDDDDSUU_) frame structure 
+at a 30kHz subcarrier spacing (SCS) with a 5ms periodicity
 
 ## Security context
 
-FRMCS is based on 5G New Radio (NR) and a 5G core. Its standardized security
+FRMCS is based on 5G New Radio (NR) and a 5G core. It's standardized security
 mechanisms improve on the legacy GSM-R security model, but the move to an
 IP-based, software-defined core also introduces and expands attack surfaces:
-core services, network functions, interfaces, orchestration and management
-systems, and connections to operational railway networks. Security therefore
-needs to protect both telecom infrastructure and safety-critical rail
-operations.
+* a. core services
+* b. network functions
+* c. interfaces
+* d. orchestration and management systems
+* e. connections to operational railway networks. 
 
-A layered approach should include strong identity and access controls,
-segmentation between networks and functions, secure configuration and
-software lifecycle management, continuous monitoring, and tested incident
-response and recovery. Controls and recovery procedures should be designed
-and assessed against railway safety and availability requirements, including
-safe operation during communication failures.
+Security solution therefore needs to protect both telco infrastructure and safety-critical 
+rail operations.
+
+A multi layered approach should include strong identity and access controls,
+macro/micro segmentation between networks and functions, secure configuration and
+software lifecycle management, continuous monitoring, and tested incident response 
+and recovery. Controls and recovery procedures should be designed and assessed against 
+railway safety and availability requirements, including safe operation during communication 
+failures.
 
 ## Subscriber identity privacy
 
