@@ -1,5 +1,41 @@
 # FRMCS Security for HST(High Speed Train)
 
+A need for modern, flexible, mission-critical communication system.
+**FRMCS** stands for **Future Railway Mobile Communication System**.
+
+It is the next-generation global communication standard being developed by the International Union of Railways (UIC) in partnership with 3GPP (the body that defines LTE/5G standards). 
+FRMCS is designed to replace the legacy GSM-R system currently used in railway operations.
+
+__Key points__:
+* __Purpose__: Provide a secure, reliable, and interoperable communication system for railways worldwide.
+* __Technology__: Based on 5G (3GPP standards), ensuring high capacity, low latency, and support for mission-critical applications.
+* __Replacement__: GSM-R will be phased out by around 2030, with FRMCS becoming the global standard.
+* __Capabilities__:
+Mission-critical voice communication for train operations (like driver–controller calls).
+High-speed data for signaling systems such as ETCS (European Train Control System).
+Support for automation, predictive maintenance, and real-time monitoring.
+* __Harmonization__: Ensures interoperability across countries so trains can move seamlessly across borders with one unified communication system.
+In short: FRMCS = 5G for Railways - a modern, flexible communication system enabling safer, more efficient, and future-proof railway operations.
+
+__How FRMCS fits into 5G NR features__:
+* __Network Slicing__ → Dedicated slices for signaling, operations, and passenger services
+FRMCS can reserve dedicated network slices for railway services, ensuring mission-critical communication is always prioritized over regular traffic.
+Example: one slice for signaling (ETCS), another for passenger services (Wi-Fi, infotainment).
+* __URLLC (Ultra-Reliable Low Latency Communication)__ → Critical for train control, ATO, and safety systems
+Critical for applications like train control, automatic train operation, and collision avoidance - where milliseconds matter.
+mMTC (Massive Machine Type Communications): Supports IoT sensors across the railway ecosystem (trackside, rolling stock, maintenance systems).
+IoT sensors for track monitoring, rolling stock, predictive maintenance.
+* __MCX (Mission-Critical Services)__ → Secure voice, video, and data for drivers, dispatchers, and field staff
+Ensures secure voice, video, and data communications for train drivers, dispatchers, and field staff.
+* __Cross-Border Roaming__ → Seamless train operations across national networks
+5G NR standards make FRMCS interoperable across different countries/operators, something GSM-R struggled with.
+FRMCS leverages 5G NR’s advanced features to deliver a dedicated, safe, and future-proof communication backbone for railways.
+
+__Key Benefits__
+* Enhanced safety and reliability
+* Future-proof with 5G evolution
+* Enabler of automation and digitalization in railways
+
 Research into a security framework for High-Speed Train (HST) and High-Speed
 UE (HSU)/High Speed Cell communications as railways transition from the Global 
 System for Mobile Communications – Railway (GSM-R) to the Future Railway Mobile
