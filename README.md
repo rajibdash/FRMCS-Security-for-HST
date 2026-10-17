@@ -77,3 +77,34 @@ still allow correlation or location inference, and SUCI does not by itself
 authenticate railway or mobile-network infrastructure. Authentication,
 authorization, and endpoint trust must be provided by the applicable 5G
 security procedures and deployment controls.
+
+## Core Security Specifications for FRMCS in 5G
+
+The security model utilizes the robust, built-in security features of the 5G core while implementing dedicated rail-specific overrides:
+* **Network Slicing Isolation**: Safety-critical train control data (such as ETCS Level 2/3) and Automatic Train Operation (ATO) run on completely isolated cryptographic network slices.
+  These slices are isolated from passenger internet traffic to prevent Denials of Service (DoS) or cross-network intrusion.
+* **Mutual Zero-Trust Authentication**: FRMCS uses 5G primary authentication via EAP-AKA' or 5G-AKA, requiring mutual authentication between the train’s On-Board Unit (OBU) and the trackside 5G Core network.
+* **Strong Ciphering & Integrity**: Data planes and control planes use 256-bit encryption algorithms (such as NIA3/NEA3) to safeguard mission-critical messaging against eavesdropping and injection attacks.
+* **Hardened MCX (Mission-Critical Services) Security**: Secure mission-critical voice, video, and data (MCPTT, MCVideo, MCData) are protected using end-to-end encryption (E2EE) at the application layer, managed by dedicated security layers like SCAS (Security Assurance Specifications)
+
+## Operational Availability & Cyber Resiliency
+
+Because a loss of communication requires high-speed trains to default to an immediate safety stop, availability is treated as a security requirement:
+* **Geo-Redundant Core Networks**: FRMCS requires a geo-separated control infrastructure. If a regional 5G core node goes offline due to a cyberattack or equipment failure, an automated failover switches to a secondary node seamlessly.
+* **Overlapping Radio Coverage**: Trackside deployment relies on multi-layered redundancy using harmonized railway bands (900 MHz and 1900 MHz). If an active base station is jammed or fails, overlapping cells immediately pick up the train's OBU without dropping the session.
+* **Coexistence and Migration Security**: During the migration phase (targeted to run through the mid-2030s), secure boundaries are established between the legacy GSM-R and the incoming 5G network to prevent legacy 2G protocol vulnerabilities from exposing the 5G core.
+
+## High-Speed Train (HST) Specific Challenges & Mitigations
+
+High-Speed Challenge | Security & Operational Impact | FRMCS 5G Technical Specification / Mitigation
+| --- | --- | --- |
+| Severe Doppler Effect	| Can cause signal degradation, making encryption synchronization fail and causing communication timeouts. | Advanced radio planning combined with Dynamic Quality of Service (QoS) Slicing and automated radio frequency tracking.|
+| Rapid Inter-Cell Handovers | High-velocity cell switching creates attack windows for rogue base stations (IMSI catchers). | 5G GOP (Group Object Policy) and seamless, pre-authenticated handovers that check the cryptographic identity of the upcoming cell before the jump occurs.|
+| Border Crossings | Multi-operator or international transit exposes critical signaling to differing public/private infrastructure.	| Cross-border Interworking Functions (IWF) and unified global subscriber identifiers ensuring identical security profiles are maintained across borders.|
+
+
+## References
+1. https://www.ericsson.com/en/blog/2024/10/mapping-a-route-to-5g-rail-corridors
+2. https://www.nokia.com/transportation/railways/frmcs/
+
+   
