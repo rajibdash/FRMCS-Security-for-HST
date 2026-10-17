@@ -1,4 +1,4 @@
-# FRMCS-Security-for-HST
+# FRMCS Security for HST(High Speed Train)
 
 Research into a security framework for High-Speed Train (HST) and High-Speed
 UE (HSU)/High Speed Cell communications as railways transition from the Global 
