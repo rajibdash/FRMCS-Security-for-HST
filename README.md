@@ -106,5 +106,8 @@ High-Speed Challenge | Security & Operational Impact | FRMCS 5G Technical Specif
 ## References
 1. https://www.ericsson.com/en/blog/2024/10/mapping-a-route-to-5g-rail-corridors
 2. https://www.nokia.com/transportation/railways/frmcs/
-
-   
+3. https://github.com/aminfakhereldine/TrainSec
+4. https://github.com/tsylla/5grail-emu5gnet
+5. https://github.com/UICrail
+6. https://github.com/kulemandev
+7. https://github.com/kulemandev/FRMCS_traffic_STGDataset
